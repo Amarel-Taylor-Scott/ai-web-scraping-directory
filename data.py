@@ -87,6 +87,9 @@ TOOLS: list[Tool] = [
     Tool("SerpApi", "SerpApi", Category.managed_api, "https://serpapi.com", False, "Proprietary",
          note="Structured search-engine results (Google/Bing/etc.) API.",
          tags=("serp", "search")),
+    Tool("Xquik", "Xquik", Category.managed_api, "https://xquik.com", False, "Proprietary",
+         note="X/Twitter data API for search, trends, profiles, monitors, webhooks, and MCP access. Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.",
+         tags=("social-data", "api", "mcp")),
 
     # --- Open-source frameworks & crawlers ---
     Tool("Scrapy", "Scrapy project", Category.framework,

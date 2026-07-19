@@ -114,8 +114,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     pl = sub.add_parser("list", help="List tools")
     pl.add_argument("--category", choices=[c.value for c in Category])
-    pl.add_argument("--open-source", action="store_true", help="Only open-source tools")
-    pl.add_argument("--proprietary", action="store_true", help="Only proprietary / hosted services")
+    source_group = pl.add_mutually_exclusive_group()
+    source_group.add_argument("--open-source", action="store_true", help="Only open-source tools")
+    source_group.add_argument("--proprietary", action="store_true", help="Only proprietary / hosted services")
     pl.set_defaults(func=cmd_list)
 
     ps = sub.add_parser("search", help="Search name/org/note/tags")

@@ -7,6 +7,7 @@ import json
 import data
 import report
 import main as cli
+import pytest
 
 
 def test_registry_nonempty():
@@ -54,3 +55,12 @@ def test_cli_parser_builds():
     assert ns.category == "reader"
     ns = parser.parse_args(["search", "firecrawl"])
     assert ns.func is cli.cmd_search
+
+
+def test_cli_rejects_conflicting_source_filters():
+    parser = cli.build_parser()
+
+    with pytest.raises(SystemExit) as error:
+        parser.parse_args(["list", "--open-source", "--proprietary"])
+
+    assert error.value.code == 2
