@@ -1,4 +1,4 @@
-"""AI Web Scraping & Crawling Directory — CLI.
+"""AI Web Scraping & Crawling Directory: CLI.
 
 Search, filter, and export a curated registry of web-scraping/crawling tools,
 and regenerate the README from it.

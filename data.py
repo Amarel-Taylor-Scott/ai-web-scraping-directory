@@ -1,4 +1,4 @@
-"""AI Web Scraping & Crawling Directory — curated registry.
+"""AI Web Scraping & Crawling Directory: curated registry.
 
 A catalog of tools for getting web data into AI/LLM pipelines: managed scraping
 APIs, open-source crawling frameworks, browser-automation engines, and
@@ -45,7 +45,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public web-scraping / crawling tools (links only).
+# Registry: curated, public web-scraping / crawling tools (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -131,11 +131,15 @@ TOOLS: list[Tool] = [
          "https://github.com/scrapinghub/splash", True, "GPL-3.0",
          note="Scriptable headless browser with an HTTP API for JS rendering.",
          tags=("rendering", "headless")),
+    Tool("browser-autopilot", "Amarel-Taylor-Scott", Category.browser_based,
+         "https://github.com/Amarel-Taylor-Scott/browser-autopilot", True, "MIT",
+         note="Declarative LLM browser-automation engine with self-troubleshooting recovery and session recording.",
+         tags=("browser", "declarative", "automation", "recording")),
 
     # --- Readers & content extractors ---
     Tool("Jina Reader", "Jina AI", Category.reader,
          "https://github.com/jina-ai/reader", True, "Apache-2.0",
-         note="r.jina.ai — prepend a URL to get clean, LLM-ready content.",
+         note="r.jina.ai: prepend a URL to get clean, LLM-ready content.",
          tags=("llm", "markdown", "url")),
     Tool("Readability", "Mozilla", Category.reader,
          "https://github.com/mozilla/readability", True, "Apache-2.0",
@@ -149,4 +153,8 @@ TOOLS: list[Tool] = [
          "https://github.com/Alir3z4/html2text", True, "GPL-3.0",
          note="Convert HTML into clean, readable Markdown/plain text.",
          tags=("markdown", "convert")),
+    Tool("docdense", "Amarel-Taylor-Scott", Category.reader,
+         "https://github.com/Amarel-Taylor-Scott/docdense", True, "MIT",
+         note="Pure-stdlib deterministic documentation extractor stripping HTML boilerplate into dense, token-chunked text for RAG.",
+         tags=("markdown", "html", "chunking", "stdlib")),
 ]
