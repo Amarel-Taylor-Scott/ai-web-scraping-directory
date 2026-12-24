@@ -1,0 +1,26 @@
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:Amarel-Taylor-Scott/browser-autopilot", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:Amarel-Taylor-Scott/docdense", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:alir3z4/html2text", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:gocolly/colly", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:jina-ai/reader", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:mendableai/firecrawl", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:microsoft/markitdown", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:microsoft/playwright", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:mozilla/readability", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:projectdiscovery/katana", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:puppeteer/puppeteer", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:scrapegraphai/scrapegraph-ai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:scrapinghub/splash", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:scrapy/scrapy", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:seleniumhq/selenium", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "to": "github:unclecode/crawl4ai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-web-scraping-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-web-scraping-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
